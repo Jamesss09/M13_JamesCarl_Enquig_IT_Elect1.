@@ -1,20 +1,13 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import React from "react";
+import CommentSection from "./CommentSection";
+import ChatScreen from "./ChatScreen";
 
 export default function App() {
-  return (
-    <View style={styles.container}>
-      <Text>James Carl Enquig</Text>
-      <StatusBar style="auto" />
-    </View>
-  );
+  return(
+  <>
+   <CommentSection />;
+   <ChatScreen />
+  
+   </>
+   )
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
